@@ -1405,5 +1405,12 @@
     "acr_brand_rate": 0.0,
     "total_queries": 50,
     "model": "sonar"
+  },
+  {
+    "date": "2026-12-02",
+    "acr_cited_rate": 0.0,
+    "acr_brand_rate": 0.0,
+    "total_queries": 50,
+    "model": "sonar"
   }
 ]
